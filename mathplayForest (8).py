@@ -42,6 +42,12 @@ from mathplayBuenoV import (
     C_VERDE, C_VERDE_CLARO, C_VERDE_TEXTO, C_AMBAR, C_NARANJA, C_BLANCO,
 )
 
+C_VERDE        = get_color_from_hex("#16a34a")
+C_VERDE_CLARO  = get_color_from_hex("#DAEFE1")
+C_VERDE_TEXTO  = get_color_from_hex("#14532d")
+C_AMBAR        = get_color_from_hex("#F0A820")
+C_NARANJA      = get_color_from_hex("#E08020")
+C_BLANCO       = get_color_from_hex("#ffffff")
 # ══════════════════════════════════════════════════════════════════════════════
 #  PALETA MathForest
 # ══════════════════════════════════════════════════════════════════════════════
